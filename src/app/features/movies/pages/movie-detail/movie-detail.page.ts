@@ -8,7 +8,7 @@ import { MovieService } from '../../../../core/services/movie.service';
     standalone: true,
     templateUrl: './movie-detail.page.html',
     imports: [CommonModule],
-    styleUrls:['./movie-detail.css']
+    styleUrls: ['./movie-detail.css']
 
 })
 export class MovieDetailPage {
@@ -27,8 +27,6 @@ export class MovieDetailPage {
                 (m.Title === id)
             );
             this.movie.set(found);
-            console.log('movie', this.movie);
-
         });
     }
 }
