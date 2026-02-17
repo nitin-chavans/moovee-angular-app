@@ -1,0 +1,22 @@
+<div class="card" (click)="select.emit(movie())" [style.border]="'4px solid ' + getCardBorderColor()">
+    <!-- <img [src]=" movie()['Image URL']" /> -->
+    <div class="poster-wrapper">
+        <img class="movie-poster" [src]=" movie()['Image URL']" alt="movie poster" />
+
+        <div class="poster-blur"></div>
+    </div>
+
+    <div class="card-body">
+        <div class="year">{{ movie().Year }}</div>
+        <h3>{{ movie().Title }}</h3>
+
+        <div class="rating" [style.background]="getCardBorderColor()">{{ movie().Rating }}</div>
+
+        <div class="genres">
+            @for (g of movie().Genres.split(','); track g) {
+            <span>{{ g }}</span>
+            }
+        </div>
+    </div>
+
+</div>

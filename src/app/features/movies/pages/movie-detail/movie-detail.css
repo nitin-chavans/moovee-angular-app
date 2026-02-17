@@ -1,0 +1,16 @@
+.movie-detail {
+    display: grid;
+    grid-template-columns: 320px 1fr;
+    gap: 48px;
+  }
+  
+  .movie-poster {
+    border-radius: 18px;
+    overflow: hidden;
+  }
+  
+  .movie-meta h1 {
+    font-size: 36px;
+    margin-bottom: 12px;
+  }
+  

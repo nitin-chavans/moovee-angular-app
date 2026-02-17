@@ -1,0 +1,11 @@
+
+<div class="detail" *ngIf="movie()">
+    <img [src]="movie()['Image URL']" />
+    <div>
+      <h1>{{ movie().Title }}</h1>
+      <p>{{ movie().Plot }}</p>
+      <p><b>Actors:</b> {{ movie().Actors }}</p>
+      <p><b>Director:</b> {{ movie().Directors }}</p>
+    </div>
+  </div>
+  

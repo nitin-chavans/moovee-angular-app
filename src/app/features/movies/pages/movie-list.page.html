@@ -1,0 +1,17 @@
+<div class="container">
+
+    <h1 class="title">Find your new favourite flick...</h1>
+    <div style="text-align: center;">
+        <search-bar (search)="search($event)" />
+
+    </div>
+
+    <div class="grid">
+        @for(movie of visible(); track movie.Title){
+        <movie-card [movie]="movie" (select)="open($event)" />
+        }
+    </div>
+
+    <div #loader class="loading">Loading more...</div>
+
+</div>

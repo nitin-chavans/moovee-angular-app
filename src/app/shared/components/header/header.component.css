@@ -1,0 +1,25 @@
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 24px 40px;
+    position: fixed;
+    width: 94%;
+    background: #1e1e1e;
+    z-index: 99;
+}
+
+.logo img:first-child {
+    height: 28px;
+    margin-right: 8px;
+}
+
+.logo img:last-child {
+    height: 24px;
+}
+
+.profile img {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+}
